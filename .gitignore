@@ -1,0 +1,10 @@
+mlruns/
+mlflow.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+Bengaluru_House_Data.csv
+EDA.ipynb
